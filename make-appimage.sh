@@ -17,6 +17,7 @@ export DEPLOY_QT=1
 export USE_HOST_DRIVERS=1
 # Deploy dependencies
 quick-sharun \
+  /usr/lib/libQt6Multimedia.so*  \
   /usr/bin/picard
 
 # Additional changes can be done in between here
